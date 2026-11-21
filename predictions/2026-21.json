@@ -1,0 +1,218 @@
+{
+  "season": 2026,
+  "round": 21,
+  "eventName": "Las Vegas Grand Prix",
+  "circuitId": "vegas",
+  "race_utc": "2026-11-22T04:00:00Z",
+  "quali_source": "fastf1",
+  "trained_on_races": 193,
+  "generated_utc": "2026-11-21T12:41:47Z",
+  "podium": [
+    "ANT",
+    "VER",
+    "NOR"
+  ],
+  "drivers": [
+    {
+      "code": "ANT",
+      "name": "Andrea Kimi Antonelli",
+      "team": "Mercedes",
+      "teamId": "mercedes",
+      "quali_pos": 1,
+      "p_win": 0.4894,
+      "p_podium": 0.7622
+    },
+    {
+      "code": "VER",
+      "name": "Max Verstappen",
+      "team": "Red Bull",
+      "teamId": "red_bull",
+      "quali_pos": 2,
+      "p_win": 0.2828,
+      "p_podium": 0.7369
+    },
+    {
+      "code": "NOR",
+      "name": "Lando Norris",
+      "team": "McLaren",
+      "teamId": "mclaren",
+      "quali_pos": 4,
+      "p_win": 0.0929,
+      "p_podium": 0.5035
+    },
+    {
+      "code": "RUS",
+      "name": "George Russell",
+      "team": "Mercedes",
+      "teamId": "mercedes",
+      "quali_pos": 3,
+      "p_win": 0.0666,
+      "p_podium": 0.4433
+    },
+    {
+      "code": "HAD",
+      "name": "Isack Hadjar",
+      "team": "Red Bull",
+      "teamId": "red_bull",
+      "quali_pos": 5,
+      "p_win": 0.0146,
+      "p_podium": 0.1879
+    },
+    {
+      "code": "LIN",
+      "name": "Arvid Lindblad",
+      "team": "RB F1 Team",
+      "teamId": "rb",
+      "quali_pos": 6,
+      "p_win": 0.0095,
+      "p_podium": 0.07
+    },
+    {
+      "code": "PIA",
+      "name": "Oscar Piastri",
+      "team": "McLaren",
+      "teamId": "mclaren",
+      "quali_pos": 7,
+      "p_win": 0.0087,
+      "p_podium": 0.0924
+    },
+    {
+      "code": "COL",
+      "name": "Franco Colapinto",
+      "team": "Alpine F1 Team",
+      "teamId": "alpine",
+      "quali_pos": 10,
+      "p_win": 0.0072,
+      "p_podium": 0.0169
+    },
+    {
+      "code": "LAW",
+      "name": "Liam Lawson",
+      "team": "RB F1 Team",
+      "teamId": "rb",
+      "quali_pos": 8,
+      "p_win": 0.0056,
+      "p_podium": 0.0216
+    },
+    {
+      "code": "GAS",
+      "name": "Pierre Gasly",
+      "team": "Alpine F1 Team",
+      "teamId": "alpine",
+      "quali_pos": 9,
+      "p_win": 0.0047,
+      "p_podium": 0.014
+    },
+    {
+      "code": "LEC",
+      "name": "Charles Leclerc",
+      "team": "Ferrari",
+      "teamId": "ferrari",
+      "quali_pos": 11,
+      "p_win": 0.0045,
+      "p_podium": 0.0516
+    },
+    {
+      "code": "HAM",
+      "name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "teamId": "ferrari",
+      "quali_pos": 12,
+      "p_win": 0.0033,
+      "p_podium": 0.0283
+    },
+    {
+      "code": "CAM",
+      "name": "Rafael Camara",
+      "team": "Haas F1 Team",
+      "teamId": "haas",
+      "quali_pos": 17,
+      "p_win": 0.0012,
+      "p_podium": 0.007
+    },
+    {
+      "code": "HUL",
+      "name": "Nico H\u00fclkenberg",
+      "team": "Audi",
+      "teamId": "audi",
+      "quali_pos": 13,
+      "p_win": 0.0011,
+      "p_podium": 0.0082
+    },
+    {
+      "code": "SAI",
+      "name": "Carlos Sainz",
+      "team": "Williams",
+      "teamId": "williams",
+      "quali_pos": 14,
+      "p_win": 0.001,
+      "p_podium": 0.0071
+    },
+    {
+      "code": "BEA",
+      "name": "Oliver Bearman",
+      "team": "Haas F1 Team",
+      "teamId": "haas",
+      "quali_pos": 22,
+      "p_win": 0.001,
+      "p_podium": 0.0073
+    },
+    {
+      "code": "STR",
+      "name": "Lance Stroll",
+      "team": "Aston Martin",
+      "teamId": "aston_martin",
+      "quali_pos": 20,
+      "p_win": 0.001,
+      "p_podium": 0.0069
+    },
+    {
+      "code": "BOT",
+      "name": "Valtteri Bottas",
+      "team": "Cadillac F1 Team",
+      "teamId": "cadillac",
+      "quali_pos": 21,
+      "p_win": 0.001,
+      "p_podium": 0.0069
+    },
+    {
+      "code": "ALB",
+      "name": "Alexander Albon",
+      "team": "Williams",
+      "teamId": "williams",
+      "quali_pos": 16,
+      "p_win": 0.001,
+      "p_podium": 0.0069
+    },
+    {
+      "code": "BOR",
+      "name": "Gabriel Bortoleto",
+      "team": "Audi",
+      "teamId": "audi",
+      "quali_pos": 15,
+      "p_win": 0.0009,
+      "p_podium": 0.0071
+    },
+    {
+      "code": "PER",
+      "name": "Sergio P\u00e9rez",
+      "team": "Cadillac F1 Team",
+      "teamId": "cadillac",
+      "quali_pos": 18,
+      "p_win": 0.0009,
+      "p_podium": 0.0069
+    },
+    {
+      "code": "ALO",
+      "name": "Fernando Alonso",
+      "team": "Aston Martin",
+      "teamId": "aston_martin",
+      "quali_pos": 19,
+      "p_win": 0.0009,
+      "p_podium": 0.007
+    }
+  ],
+  "actual": null,
+  "score": null,
+  "issue_number": 2
+}
