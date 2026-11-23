@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-08T23:10:39Z",
+ "generated_utc": "2026-11-23T00:30:46Z",
  "from_season": 2024,
  "races": [
   {
@@ -2067,7 +2067,7 @@
     "RUS",
     "LEC"
    ],
-   "p_actual_winner": 0.0761,
+   "p_actual_winner": 0.0764,
    "model": {
     "winner": false,
     "podium_hits": 1,
@@ -2084,9 +2084,9 @@
    "round": 20,
    "eventName": "Brazilian Grand Prix",
    "predicted": [
-    "ANT",
     "NOR",
-    "RUS"
+    "RUS",
+    "ANT"
    ],
    "actual": [
     "NOR",
@@ -2098,9 +2098,9 @@
     "RUS",
     "ANT"
    ],
-   "p_actual_winner": 0.3083,
+   "p_actual_winner": 0.3036,
    "model": {
-    "winner": false,
+    "winner": true,
     "podium_hits": 1,
     "exact": false
    },
@@ -2109,21 +2109,52 @@
     "podium_hits": 1,
     "exact": false
    }
+  },
+  {
+   "season": 2026,
+   "round": 21,
+   "eventName": "Las Vegas Grand Prix",
+   "predicted": [
+    "ANT",
+    "VER",
+    "NOR"
+   ],
+   "actual": [
+    "VER",
+    "NOR",
+    "PIA"
+   ],
+   "grid_top3": [
+    "ANT",
+    "VER",
+    "RUS"
+   ],
+   "p_actual_winner": 0.2944,
+   "model": {
+    "winner": false,
+    "podium_hits": 2,
+    "exact": false
+   },
+   "baseline": {
+    "winner": false,
+    "podium_hits": 1,
+    "exact": false
+   }
   }
  ],
  "summary": {
   "overall": {
    "model": {
-    "races": 68,
-    "winner_pct": 60.3,
+    "races": 69,
+    "winner_pct": 60.9,
     "podium_hits_avg": 1.99,
-    "exact_pct": 11.8
+    "exact_pct": 11.6
    },
    "baseline": {
-    "races": 68,
-    "winner_pct": 61.8,
-    "podium_hits_avg": 1.97,
-    "exact_pct": 8.8
+    "races": 69,
+    "winner_pct": 60.9,
+    "podium_hits_avg": 1.96,
+    "exact_pct": 8.7
    }
   },
   "by_season": {
@@ -2157,16 +2188,16 @@
    },
    "2026": {
     "model": {
-     "races": 20,
-     "winner_pct": 65.0,
-     "podium_hits_avg": 1.8,
-     "exact_pct": 10.0
+     "races": 21,
+     "winner_pct": 66.7,
+     "podium_hits_avg": 1.81,
+     "exact_pct": 9.5
     },
     "baseline": {
-     "races": 20,
-     "winner_pct": 70.0,
-     "podium_hits_avg": 1.75,
-     "exact_pct": 5.0
+     "races": 21,
+     "winner_pct": 66.7,
+     "podium_hits_avg": 1.71,
+     "exact_pct": 4.8
     }
    }
   }

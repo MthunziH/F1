@@ -3859,7 +3859,7 @@ season,round,date,eventName,circuitId,driverId,driverCode,driverName,constructor
 2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,3.0,76.633,3,4,4,12.0,Finished,ergast
 2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,norris,NOR,Lando Norris,mclaren,McLaren,6.0,76.728,6,5,5,10.0,Finished,ergast
 2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,russell,RUS,George Russell,mercedes,Mercedes,2.0,76.523,2,6,6,8.0,Finished,ergast
-2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,lawson,LAW,Liam Lawson,rb,RB F1 Team,8.0,77.029,22,7,7,6.0,Finished,ergast
+2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,lawson,LAW,Liam Lawson,rb,RB F1 Team,22.0,,22,7,7,6.0,Finished,ergast
 2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,bortoleto,BOR,Gabriel Bortoleto,audi,Audi,13.0,77.68,13,8,8,4.0,Finished,ergast
 2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,hadjar,HAD,Isack Hadjar,red_bull,Red Bull,7.0,76.9,7,9,9,2.0,Finished,ergast
 2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,ryo_hirakawa,HIR,Ryo Hirakawa,haas,Haas F1 Team,18.0,78.958,18,10,10,1.0,Finished,ergast
@@ -3875,25 +3875,47 @@ season,round,date,eventName,circuitId,driverId,driverCode,driverName,constructor
 2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,bottas,BOT,Valtteri Bottas,cadillac,Cadillac F1 Team,21.0,79.852,21,20,R,0.0,Retired,ergast
 2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,stroll,STR,Lance Stroll,aston_martin,Aston Martin,19.0,79.072,19,21,R,0.0,Retired,ergast
 2026,19,2026-11-01,Mexico City Grand Prix,rodriguez,alonso,ALO,Fernando Alonso,aston_martin,Aston Martin,17.0,78.908,17,22,R,0.0,Retired,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,norris,NOR,Lando Norris,mclaren,McLaren,1.0,,-1,1,1,25.0,Finished,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,16.0,,-1,2,2,18.0,Finished,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,hadjar,HAD,Isack Hadjar,red_bull,Red Bull,7.0,,-1,3,3,15.0,Finished,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,russell,RUS,George Russell,mercedes,Mercedes,2.0,,-1,4,4,12.0,Finished,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,antonelli,ANT,Andrea Kimi Antonelli,mercedes,Mercedes,3.0,,-1,5,5,10.0,Finished,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,piastri,PIA,Oscar Piastri,mclaren,McLaren,12.0,,-1,6,6,8.0,Finished,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,4.0,,-1,7,7,6.0,Finished,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,lawson,LAW,Liam Lawson,rb,RB F1 Team,5.0,,-1,8,8,4.0,Finished,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,hamilton,HAM,Lewis Hamilton,ferrari,Ferrari,11.0,,-1,9,9,2.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,hulkenberg,HUL,Nico Hülkenberg,audi,Audi,6.0,,-1,10,10,1.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,arvid_lindblad,LIN,Arvid Lindblad,rb,RB F1 Team,14.0,,-1,11,11,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,alonso,ALO,Fernando Alonso,aston_martin,Aston Martin,9.0,,-1,12,12,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,colapinto,COL,Franco Colapinto,alpine,Alpine F1 Team,17.0,,-1,13,13,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,gasly,GAS,Pierre Gasly,alpine,Alpine F1 Team,18.0,,-1,14,14,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,albon,ALB,Alexander Albon,williams,Williams,10.0,,-1,15,15,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,bortoleto,BOR,Gabriel Bortoleto,audi,Audi,22.0,,-1,16,16,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,bearman,BEA,Oliver Bearman,haas,Haas F1 Team,8.0,,-1,17,17,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,perez,PER,Sergio Pérez,cadillac,Cadillac F1 Team,21.0,,-1,18,18,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,sainz,SAI,Carlos Sainz,williams,Williams,15.0,,-1,19,19,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,rafael_camara,,Rafael Camara,haas,Haas F1 Team,13.0,,-1,20,20,0.0,Lapped,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,stroll,STR,Lance Stroll,aston_martin,Aston Martin,19.0,,-1,21,R,0.0,Retired,ergast
-2026,20,2026-11-08,Brazilian Grand Prix,interlagos,bottas,BOT,Valtteri Bottas,cadillac,Cadillac F1 Team,20.0,,-1,22,W,0.0,Did not start,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,norris,NOR,Lando Norris,mclaren,McLaren,1.0,87.47,1,1,1,25.0,Finished,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,16.0,91.238,21,2,2,18.0,Finished,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,hadjar,HAD,Isack Hadjar,red_bull,Red Bull,7.0,87.218,5,3,3,15.0,Finished,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,russell,RUS,George Russell,mercedes,Mercedes,2.0,86.745,7,4,4,12.0,Finished,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,antonelli,ANT,Andrea Kimi Antonelli,mercedes,Mercedes,3.0,88.095,2,5,5,10.0,Finished,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,piastri,PIA,Oscar Piastri,mclaren,McLaren,12.0,90.369,10,6,6,8.0,Finished,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,lawson,LAW,Liam Lawson,rb,RB F1 Team,5.0,87.049,3,7,7,6.0,Finished,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,4.0,88.082,14,8,8,4.0,Finished,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,hamilton,HAM,Lewis Hamilton,ferrari,Ferrari,11.0,90.001,20,9,9,2.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,hulkenberg,HUL,Nico Hülkenberg,audi,Audi,6.0,88.361,4,10,10,1.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,arvid_lindblad,LIN,Arvid Lindblad,rb,RB F1 Team,14.0,91.687,18,11,11,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,alonso,ALO,Fernando Alonso,aston_martin,Aston Martin,9.0,89.072,8,12,12,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,colapinto,COL,Franco Colapinto,alpine,Alpine F1 Team,17.0,93.327,13,13,13,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,gasly,GAS,Pierre Gasly,alpine,Alpine F1 Team,18.0,93.449,15,14,14,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,albon,ALB,Alexander Albon,williams,Williams,10.0,88.918,9,15,15,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,bortoleto,BOR,Gabriel Bortoleto,audi,Audi,22.0,101.564,19,16,16,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,bearman,BEA,Oliver Bearman,haas,Haas F1 Team,8.0,89.13,6,17,17,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,perez,PER,Sergio Pérez,cadillac,Cadillac F1 Team,21.0,94.509,22,18,18,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,sainz,SAI,Carlos Sainz,williams,Williams,15.0,91.785,12,19,19,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,rafael_camara,CAM,Rafael Camara,haas,Haas F1 Team,13.0,91.515,11,20,20,0.0,Lapped,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,stroll,STR,Lance Stroll,aston_martin,Aston Martin,19.0,93.653,16,21,R,0.0,Retired,ergast
+2026,20,2026-11-08,Brazilian Grand Prix,interlagos,bottas,BOT,Valtteri Bottas,cadillac,Cadillac F1 Team,20.0,93.774,17,22,W,0.0,Did not start,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,2.0,94.151,1,1,1,25.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,norris,NOR,Lando Norris,mclaren,McLaren,4.0,94.244,3,2,2,18.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,piastri,PIA,Oscar Piastri,mclaren,McLaren,7.0,94.763,17,3,3,15.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,antonelli,ANT,Andrea Kimi Antonelli,mercedes,Mercedes,1.0,93.893,6,4,4,12.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,gasly,GAS,Pierre Gasly,alpine,Alpine F1 Team,9.0,94.559,8,5,5,10.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,colapinto,COL,Franco Colapinto,alpine,Alpine F1 Team,10.0,94.982,9,6,6,8.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,hamilton,HAM,Lewis Hamilton,ferrari,Ferrari,12.0,95.253,11,7,7,6.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,sainz,SAI,Carlos Sainz,williams,Williams,14.0,95.588,20,8,8,4.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,russell,RUS,George Russell,mercedes,Mercedes,3.0,94.224,2,9,9,2.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,11.0,95.04,10,10,10,1.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,hulkenberg,HUL,Nico Hülkenberg,audi,Audi,13.0,95.46,12,11,11,0.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,bortoleto,BOR,Gabriel Bortoleto,audi,Audi,15.0,95.993,13,12,12,0.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,bearman,BEA,Oliver Bearman,haas,Haas F1 Team,22.0,108.005,22,13,13,0.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,lawson,LAW,Liam Lawson,rb,RB F1 Team,8.0,95.048,7,14,14,0.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,hadjar,HAD,Isack Hadjar,red_bull,Red Bull,5.0,94.592,4,15,15,0.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,rafael_camara,CAM,Rafael Camara,haas,Haas F1 Team,17.0,96.22,15,16,16,0.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,stroll,STR,Lance Stroll,aston_martin,Aston Martin,20.0,97.55,21,17,17,0.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,bottas,BOT,Valtteri Bottas,cadillac,Cadillac F1 Team,21.0,97.601,19,18,18,0.0,Finished,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,alonso,ALO,Fernando Alonso,aston_martin,Aston Martin,19.0,97.4,18,19,19,0.0,Retired,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,arvid_lindblad,LIN,Arvid Lindblad,rb,RB F1 Team,6.0,94.668,5,20,R,0.0,Retired,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,perez,PER,Sergio Pérez,cadillac,Cadillac F1 Team,18.0,97.383,16,21,R,0.0,Retired,ergast
+2026,21,2026-11-22,Las Vegas Grand Prix,vegas,albon,ALB,Alexander Albon,williams,Williams,16.0,95.856,14,22,W,0.0,Did not start,ergast
