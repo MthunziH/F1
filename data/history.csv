@@ -3919,3 +3919,25 @@ season,round,date,eventName,circuitId,driverId,driverCode,driverName,constructor
 2026,21,2026-11-22,Las Vegas Grand Prix,vegas,arvid_lindblad,LIN,Arvid Lindblad,rb,RB F1 Team,6.0,94.668,5,20,R,0.0,Retired,ergast
 2026,21,2026-11-22,Las Vegas Grand Prix,vegas,perez,PER,Sergio Pérez,cadillac,Cadillac F1 Team,18.0,97.383,16,21,R,0.0,Retired,ergast
 2026,21,2026-11-22,Las Vegas Grand Prix,vegas,albon,ALB,Alexander Albon,williams,Williams,16.0,95.856,14,22,W,0.0,Did not start,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,antonelli,ANT,Andrea Kimi Antonelli,mercedes,Mercedes,2.0,,2,1,1,25.0,Finished,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,russell,RUS,George Russell,mercedes,Mercedes,1.0,,1,2,2,18.0,Finished,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,piastri,PIA,Oscar Piastri,mclaren,McLaren,4.0,,4,3,3,15.0,Finished,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,max_verstappen,VER,Max Verstappen,red_bull,Red Bull,6.0,,6,4,4,12.0,Finished,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,norris,NOR,Lando Norris,mclaren,McLaren,3.0,,3,5,5,10.0,Finished,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,hamilton,HAM,Lewis Hamilton,ferrari,Ferrari,9.0,,9,6,6,8.0,Finished,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,leclerc,LEC,Charles Leclerc,ferrari,Ferrari,7.0,,7,7,7,6.0,Finished,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,hadjar,HAD,Isack Hadjar,red_bull,Red Bull,5.0,,5,8,8,4.0,Finished,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,lawson,LAW,Liam Lawson,rb,RB F1 Team,10.0,,10,9,9,2.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,bortoleto,BOR,Gabriel Bortoleto,audi,Audi,13.0,,13,10,10,1.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,bearman,BEA,Oliver Bearman,haas,Haas F1 Team,11.0,,11,11,11,0.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,hulkenberg,HUL,Nico Hülkenberg,audi,Audi,16.0,,15,12,12,0.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,colapinto,COL,Franco Colapinto,alpine,Alpine F1 Team,14.0,,14,13,13,0.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,gasly,GAS,Pierre Gasly,alpine,Alpine F1 Team,12.0,,12,14,14,0.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,sainz,SAI,Carlos Sainz,williams,Williams,17.0,,16,15,15,0.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,rafael_camara,CAM,Rafael Camara,haas,Haas F1 Team,15.0,,18,16,16,0.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,albon,ALB,Alexander Albon,williams,Williams,18.0,,17,17,17,0.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,perez,PER,Sergio Pérez,cadillac,Cadillac F1 Team,22.0,,22,18,18,0.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,bottas,BOT,Valtteri Bottas,cadillac,Cadillac F1 Team,21.0,,21,19,19,0.0,Lapped,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,alonso,ALO,Fernando Alonso,aston_martin,Aston Martin,19.0,,19,20,R,0.0,Retired,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,stroll,STR,Lance Stroll,aston_martin,Aston Martin,20.0,,20,21,R,0.0,Retired,ergast
+2026,22,2026-11-29,Qatar Grand Prix,losail,arvid_lindblad,LIN,Arvid Lindblad,rb,RB F1 Team,8.0,,8,22,R,0.0,Retired,ergast

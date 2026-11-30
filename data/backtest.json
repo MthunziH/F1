@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-23T00:30:46Z",
+ "generated_utc": "2026-11-30T01:39:02Z",
  "from_season": 2024,
  "races": [
   {
@@ -2140,21 +2140,52 @@
     "podium_hits": 1,
     "exact": false
    }
+  },
+  {
+   "season": 2026,
+   "round": 22,
+   "eventName": "Qatar Grand Prix",
+   "predicted": [
+    "RUS",
+    "ANT",
+    "NOR"
+   ],
+   "actual": [
+    "ANT",
+    "RUS",
+    "PIA"
+   ],
+   "grid_top3": [
+    "RUS",
+    "ANT",
+    "NOR"
+   ],
+   "p_actual_winner": 0.2058,
+   "model": {
+    "winner": false,
+    "podium_hits": 2,
+    "exact": false
+   },
+   "baseline": {
+    "winner": false,
+    "podium_hits": 2,
+    "exact": false
+   }
   }
  ],
  "summary": {
   "overall": {
    "model": {
-    "races": 69,
-    "winner_pct": 60.9,
+    "races": 70,
+    "winner_pct": 60.0,
     "podium_hits_avg": 1.99,
-    "exact_pct": 11.6
+    "exact_pct": 11.4
    },
    "baseline": {
-    "races": 69,
-    "winner_pct": 60.9,
+    "races": 70,
+    "winner_pct": 60.0,
     "podium_hits_avg": 1.96,
-    "exact_pct": 8.7
+    "exact_pct": 8.6
    }
   },
   "by_season": {
@@ -2188,16 +2219,16 @@
    },
    "2026": {
     "model": {
-     "races": 21,
-     "winner_pct": 66.7,
-     "podium_hits_avg": 1.81,
-     "exact_pct": 9.5
+     "races": 22,
+     "winner_pct": 63.6,
+     "podium_hits_avg": 1.82,
+     "exact_pct": 9.1
     },
     "baseline": {
-     "races": 21,
-     "winner_pct": 66.7,
-     "podium_hits_avg": 1.71,
-     "exact_pct": 4.8
+     "races": 22,
+     "winner_pct": 63.6,
+     "podium_hits_avg": 1.73,
+     "exact_pct": 4.5
     }
    }
   }
