@@ -212,7 +212,17 @@
       "p_podium": 0.0068
     }
   ],
-  "actual": null,
-  "score": null,
+  "actual": {
+    "podium": [
+      "VER",
+      "PIA",
+      "ANT"
+    ]
+  },
+  "score": {
+    "winner": false,
+    "podium_hits": 1,
+    "exact": false
+  },
   "issue_number": 4
 }
